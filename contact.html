@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact, Morel.A Tailoring Studio</title>
+  <meta name="description" content="Prendre rendez-vous avec l’atelier Morel.A Tailoring Studio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a href="index.html" class="brand-mark" aria-label="Morel.A Tailoring Studio">
+        <img src="web_img/Logo_Morel_A_trim.png" alt="Morel.A Tailoring Studio" />
+      </a>
+
+      <nav aria-label="Navigation principale">
+        <ul class="nav-list" id="nav-list">
+          <li><a href="index.html" class="nav-item">Atelier</a></li>
+          <li><a href="catalogue.html" class="nav-item">Catalogue</a></li>
+          <li><a href="apropos.html" class="nav-item">À propos</a></li>
+          <li><a href="contact.html" class="nav-item is-active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="burger" id="burger-btn" aria-expanded="false" aria-controls="nav-list">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-top">
+      <div class="wrap page-top-grid">
+        <h1 class="serif-lg">Contacter l’atelier</h1>
+        <p class="page-top-lead">Prise de mesures, commande sur mesure ou collaboration.</p>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="contact-layout">
+        <div>
+          <p class="contact-intro">
+            Préparez votre demande pour une pièce de la collection <em>La Rémanence</em>, une tenue de gala ou un rendez-vous d’essayage.
+          </p>
+
+          <ul class="atelier-specs">
+            <li>
+              <span>Atelier</span>
+              <strong>Morel.A Tailoring Studio</strong>
+            </li>
+            <li>
+              <span>Direction artistique</span>
+              <strong>Morel Aholou</strong>
+            </li>
+            <li>
+              <span>Accueil</span>
+              <strong>Sur rendez-vous, du lundi au samedi, de 09h à 19h</strong>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <form class="minimal-form" id="contact-form">
+            <div class="field-line">
+              <label for="name">Nom complet</label>
+              <input type="text" id="name" name="name" placeholder="Votre nom" required />
+            </div>
+
+            <div class="field-line">
+              <label for="email">E-mail ou téléphone</label>
+              <input type="text" id="email" name="email" placeholder="adresse@exemple.com" required />
+            </div>
+
+            <div class="field-line">
+              <label for="service">Objet</label>
+              <select id="service" name="service">
+                <option value="sur-mesure">Commande sur mesure</option>
+                <option value="remanence">Pièce de la collection La Rémanence</option>
+                <option value="gala">Tenue de gala ou cérémonie</option>
+                <option value="collaboration">Collaboration ou presse</option>
+              </select>
+            </div>
+
+            <div class="field-line">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Précisez la pièce, l’occasion ou vos délais" required></textarea>
+            </div>
+
+            <button type="submit" class="submit-editorial">Préparer la demande</button>
+          </form>
+
+          <div class="form-confirm" id="form-confirm" role="status">
+            <h2 class="serif-lg">Message prêt</h2>
+            <p>
+              Aucun serveur d’envoi n’est encore connecté sur ce site statique. Copiez le récapitulatif ci-dessous pour l’envoyer directement à l’atelier :
+            </p>
+            <div class="draft-box" id="draft-box"></div>
+            <div class="confirm-actions">
+              <button type="button" class="submit-editorial" id="copy-draft">Copier le message</button>
+              <button type="button" class="link-editorial" id="form-reset">Modifier la demande</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-bar">
+      <span>Morel.A Tailoring Studio, Morel Aholou</span>
+      <ul class="footer-nav">
+        <li><a href="index.html">Atelier</a></li>
+        <li><a href="catalogue.html">Catalogue</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <span>2026</span>
+    </div>
+  </footer>
+
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/contact.js"></script>
+</body>
+</html>

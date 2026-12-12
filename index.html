@@ -1,18 +1,206 @@
 <!DOCTYPE html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MOREL.A — Styliste / Créateur</title>
-    <meta name="description" content="MOREL.A, styliste-couturier indépendant. Portfolio artistique : créations, univers et processus créatif." />
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morel.A Tailoring Studio</title>
+  <meta name="description" content="Morel.A Tailoring Studio : maison de couture contemporaine et créations sur mesure." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a href="index.html" class="brand-mark" aria-label="Morel.A Tailoring Studio">
+        <img src="web_img/Logo_Morel_A_trim.png" alt="Morel.A Tailoring Studio" />
+      </a>
+
+      <nav aria-label="Navigation principale">
+        <ul class="nav-list" id="nav-list">
+          <li><a href="index.html" class="nav-item is-active">Atelier</a></li>
+          <li><a href="catalogue.html" class="nav-item">Catalogue</a></li>
+          <li><a href="apropos.html" class="nav-item">À propos</a></li>
+          <li><a href="contact.html" class="nav-item">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="burger" id="burger-btn" aria-expanded="false" aria-controls="nav-list">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-editorial">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <h1 class="serif-xl">Morel.A Tailoring Studio</h1>
+          <p>Coupes structurées, teintures indigo à la main et commandes sur mesure.</p>
+          <a href="catalogue.html" class="link-editorial">
+            <span>Explorer le catalogue</span>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-visuals">
+          <figure data-parallax="0.04">
+            <div class="hero-photo-primary">
+              <img src="web_img/Portrait_Studio_Minimaliste.jpg" alt="Silhouette ensemble noir zippé Morel.A" fetchpriority="high" />
+            </div>
+            <figcaption class="plate-caption">
+              <span>Studio minimaliste</span>
+              <span>Crêpe noir</span>
+            </figcaption>
+          </figure>
+
+          <figure data-parallax="-0.05">
+            <div class="hero-photo-secondary">
+              <img src="web_img/La_Remanence_Studio_01.jpg" alt="Robe sirène indigo collection La Rémanence" fetchpriority="high" />
+            </div>
+            <figcaption class="plate-caption">
+              <span>La Rémanence</span>
+              <span>Indigo</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="index-section">
+      <div class="wrap">
+        <div class="index-head">
+          <h2 class="serif-lg">Collections</h2>
+          <span class="index-years">2024 à 2026</span>
+        </div>
+
+        <ul class="collection-index-list">
+          <li class="collection-index-row">
+            <a href="catalogue.html?collection=remanence" class="collection-index-link" data-preview="web_img/La_Remanence_01.jpg">
+              <span class="idx-num">01</span>
+              <span class="idx-title">La Rémanence</span>
+              <span class="idx-meta">Défilé FIMAC 7 et Studio (8 silhouettes)</span>
+              <span class="idx-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M3 8h10M9 4l4 4-4 4" />
+                </svg>
+              </span>
+            </a>
+          </li>
+          <li class="collection-index-row">
+            <a href="catalogue.html?collection=studio" class="collection-index-link" data-preview="web_img/Studio_Robe_Vert_Lime.jpg">
+              <span class="idx-num">02</span>
+              <span class="idx-title">Atelier Studio</span>
+              <span class="idx-meta">Sur mesure, wax et broderie (7 silhouettes)</span>
+              <span class="idx-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M3 8h10M9 4l4 4-4 4" />
+                </svg>
+              </span>
+            </a>
+          </li>
+          <li class="collection-index-row">
+            <a href="catalogue.html?collection=evenements" class="collection-index-link" data-preview="web_img/Gala_IFAM_2024_Robe_Noire.jpg">
+              <span class="idx-num">03</span>
+              <span class="idx-title">Galas et Événements</span>
+              <span class="idx-meta">Gala IFAM 2024 et JEF 2025 (2 silhouettes)</span>
+              <span class="idx-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M3 8h10M9 4l4 4-4 4" />
+                </svg>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="hover-preview" id="hover-preview" aria-hidden="true">
+        <img id="hover-preview-img" src="web_img/La_Remanence_01.jpg" alt="" />
+      </div>
+    </section>
+
+    <section class="remanence-feature">
+      <div class="wrap remanence-grid">
+        <div class="remanence-sticky">
+          <h2 class="serif-lg">Défilé La Rémanence</h2>
+          <p>
+            Présentée au Festival International Mod’Art Culture (FIMAC 7), la collection explore l’empreinte laissée par la teinture sur le coton brut : bleus profonds, réserves blanches et volumes asymétriques.
+          </p>
+          <a href="catalogue.html?collection=remanence" class="link-editorial">
+            <span>Feuilleter la collection</span>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="remanence-plates">
+          <figure class="plate" data-parallax="0.04">
+            <div class="plate-media">
+              <a href="catalogue.html?collection=remanence">
+                <img src="web_img/La_Remanence_02.jpg" alt="Ensemble homme batik indigo FIMAC 7" />
+              </a>
+            </div>
+            <figcaption class="plate-caption">
+              <span>Look 02, FIMAC 7</span>
+              <span>Indigo sur toile</span>
+            </figcaption>
+          </figure>
+
+          <figure class="plate" data-parallax="-0.04">
+            <div class="plate-media">
+              <a href="catalogue.html?collection=remanence">
+                <img src="web_img/La_Remanence_05.jpg" alt="Robe asymétrique basque FIMAC 7" />
+              </a>
+            </div>
+            <figcaption class="plate-caption">
+              <span>Look 05, FIMAC 7</span>
+              <span>Volume basque</span>
+            </figcaption>
+          </figure>
+
+          <figure class="plate" data-parallax="0.04">
+            <div class="plate-media">
+              <a href="catalogue.html?collection=remanence">
+                <img src="web_img/La_Remanence_03.jpg" alt="Robe bustier noué FIMAC 7" />
+              </a>
+            </div>
+            <figcaption class="plate-caption">
+              <span>Look 03, FIMAC 7</span>
+              <span>Bustier noué</span>
+            </figcaption>
+          </figure>
+
+          <figure class="plate" data-parallax="-0.04">
+            <div class="plate-media">
+              <a href="catalogue.html?collection=remanence">
+                <img src="web_img/La_Remanence_Studio_03.jpg" alt="Robe fourreau cordelière et cauris" />
+              </a>
+            </div>
+            <figcaption class="plate-caption">
+              <span>Édition Studio</span>
+              <span>Cordelière et cauris</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-bar">
+      <span>Morel.A Tailoring Studio, Morel Aholou</span>
+      <ul class="footer-nav">
+        <li><a href="index.html">Atelier</a></li>
+        <li><a href="catalogue.html">Catalogue</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <span>2026</span>
+    </div>
+  </footer>
+
+  <script defer src="js/animations.js"></script>
+</body>
 </html>

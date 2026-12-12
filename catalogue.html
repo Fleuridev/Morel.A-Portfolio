@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalogue, Morel.A Tailoring Studio</title>
+  <meta name="description" content="Feuilletez le lookbook Morel.A Tailoring Studio : La Rémanence, Atelier Studio et Galas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a href="index.html" class="brand-mark" aria-label="Morel.A Tailoring Studio">
+        <img src="web_img/Logo_Morel_A_trim.png" alt="Morel.A Tailoring Studio" />
+      </a>
+
+      <nav aria-label="Navigation principale">
+        <ul class="nav-list" id="nav-list">
+          <li><a href="index.html" class="nav-item">Atelier</a></li>
+          <li><a href="catalogue.html" class="nav-item is-active">Catalogue</a></li>
+          <li><a href="apropos.html" class="nav-item">À propos</a></li>
+          <li><a href="contact.html" class="nav-item">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="burger" id="burger-btn" aria-expanded="false" aria-controls="nav-list">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="catalogue-top">
+      <div class="wrap catalogue-top-bar">
+        <h1 class="serif-lg">Catalogue des silhouettes</h1>
+        <p class="page-top-lead">Tournez les pages ou choisissez un chapitre.</p>
+      </div>
+    </section>
+
+    <section class="wrap book-workspace">
+      <div class="book-chapters">
+        <div class="filter-tabs" role="tablist" aria-label="Accès par chapitre">
+          <button type="button" class="tab-btn is-active" data-chapter="cover">Couverture</button>
+          <button type="button" class="tab-btn" data-chapter="remanence">La Rémanence</button>
+          <button type="button" class="tab-btn" data-chapter="studio">Atelier Studio</button>
+          <button type="button" class="tab-btn" data-chapter="evenements">Galas</button>
+        </div>
+        <span class="count-note" id="book-status">Couverture</span>
+      </div>
+
+      <div class="book-viewport">
+        <div class="book-stage is-closed-front" id="book-stage"></div>
+
+        <div class="book-controls">
+          <button type="button" class="book-btn" id="book-prev" disabled>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M13 8H3M7 4L3 8l4 4" />
+            </svg>
+            <span>Page précédente</span>
+          </button>
+
+          <div class="book-progress">
+            <span id="book-counter">00 / 17</span>
+            <div class="book-progress-track">
+              <div class="book-progress-fill" id="book-progress-fill"></div>
+            </div>
+          </div>
+
+          <button type="button" class="book-btn" id="book-next">
+            <span id="book-next-label">Ouvrir</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="zoom-overlay" id="zoom-overlay" role="dialog" aria-modal="true" aria-label="Aperçu agrandi">
+    <button type="button" class="zoom-close" id="zoom-close">Fermer</button>
+    <div id="zoom-slot"></div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap footer-bar">
+      <span>Morel.A Tailoring Studio, Morel Aholou</span>
+      <ul class="footer-nav">
+        <li><a href="index.html">Atelier</a></li>
+        <li><a href="catalogue.html">Catalogue</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <span>2026</span>
+    </div>
+  </footer>
+
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/catalogue-data.js"></script>
+  <script defer src="js/catalogue.js"></script>
+</body>
+</html>
